@@ -49,10 +49,8 @@ const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)
 
 if (typewriterEl && !prefersReducedMotion) {
   const phrases = [
-    "Ciao mondo!",
-    "Olá Mundo!",
     "Hello World!",
-    "Costruisco software e API."
+    
   ];
 
   let phraseIndex = 0;
