@@ -3,5 +3,5 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  base: "/", // oppure "/nome-repository/"
+  base: "/sgarlata94-del/", // oppure "/nome-repository/"
 });
