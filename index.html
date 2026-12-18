@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Il Tuo Nome — Sviluppatore Software</title>
+  <meta
+    name="description"
+    content="Portfolio personale di [Il Tuo Nome]: progetti software, competenze backend, database, AI e note tecniche."
+  />
+  <meta property="og:title" content="Il Tuo Nome — Portfolio" />
+  <meta
+    property="og:description"
+    content="Progetti, stack tecnologico e appunti di sviluppo."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Torna in alto">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>tuonome.dev</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Apri menu"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        ☰
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Navigazione principale">
+        <a href="#skills">Competenze</a>
+        <a href="#projects">Progetti</a>
+        <a href="#notes">Note</a>
+        <a href="#contact">Contatti</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero container">
+      <p class="eyebrow">Portfolio personale</p>
+      <h1 class="hero-title">
+        <span id="typewriter">Ciao mondo!</span>
+        <span class="cursor" aria-hidden="true">|</span>
+      </h1>
+      <p class="hero-lead">
+        Sono <strong>[Il Tuo Nome]</strong>, sviluppatore appassionato di sistemi backend,
+        strumenti per sviluppatori e intelligenza artificiale. Qui raccolgo cosa uso,
+        cosa costruisco e qualche appunto strada facendo.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">Vedi i progetti</a>
+        <a class="btn btn-secondary" href="https://github.com/tuo-username" target="_blank" rel="noopener noreferrer">
+          GitHub
+        </a>
+      </div>
+    </section>
+
+    <!-- COMPETENZE -->
+    <section id="skills" class="section container">
+      <div class="section-head">
+        <h2>Competenze</h2>
+        <p class="section-sub">Linguaggi, framework e strumenti che uso di più.</p>
+      </div>
+
+      <div class="skill-group">
+        <h3>Linguaggi</h3>
+        <div class="skill-grid">
+          <div class="skill-card">
+            <span class="skill-icon" style="--badge: #3776ab">Py</span>
+            <span class="skill-name">Python</span>
+          </div>
+          <div class="skill-card">
+            <span class="skill-icon" style="--badge: #3178c6">TS</span>
+            <span class="skill-name">TypeScript</span>
+          </div>
+          <div class="skill-card">
+            <span class="skill-icon" style="--badge: #e6c200; color: #111">JS</span>
+            <span class="skill-name">JavaScript</span>
+          </div>
+          <div class="skill-card">
+            <span class="skill-icon" style="--badge: #00599c">C++</span>
+            <span class="skill-name">C++</span>
+          </div>
+          <div class="skill-card">
+            <span class="skill-icon" style="--badge: #654ff0">AS</span>
+            <span class="skill-name">AssemblyScript</span>
+          </div>
+          <div class="skill-card">
+            <span class="skill-icon" style="--badge: #00758f">SQL</span>
+            <span class="skill-name">SQL</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3>Backend e API</h3>
+        <div class="skill-grid">
+          <div class="skill-card">
+            <span class="skill-icon" style="--badge: #3c873a">Nd</span>
+            <span class="skill-name">Node.js</span>
+          </div>
+          <div class="skill-card">
+            <span class="skill-icon" style="--badge: #009688">FA</span>
+            <span class="skill-name">FastAPI</span>
+          </div>
+          <div class="skill-card">
+            <span class="skill-icon" style="--badge: #244c5a">gR</span>
+            <span class="skill-name">gRPC</span>
+          </div>
+          <div class="skill-card">
+            <span class="skill-icon" style="--badge: #e10098">GQ</span>
+            <span class="skill-name">GraphQL</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3>Database</h3>
+        <div class="skill-grid">
+          <div class="skill-card">
+            <span class="skill-icon" style="--badge: #336791">PG</span>
+            <span class="skill-name">PostgreSQL</span>
+          </div>
+          <div class="skill-card">
+            <span class="skill-icon" style="--badge: #00758f">My</span>
+            <span class="skill-name">MySQL</span>
+          </div>
+          <div class="skill-card">
+            <span class="skill-icon" style="--badge: #0f80cc">SL</span>
+            <span class="skill-name">SQLite</span>
+          </div>
+          <div class="skill-card">
+            <span class="skill-icon" style="--badge: #47a248">Mg</span>
+            <span class="skill-name">MongoDB</span>
+          </div>
+          <div class="skill-card">
+            <span class="skill-icon" style="--badge: #d82c20">Rd</span>
+            <span class="skill-name">Redis</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3>AI, Data Science e Strumenti</h3>
+        <div class="skill-grid">
+          <div class="skill-card">
+            <span class="skill-icon" style="--badge: #ee4c2c">PT</span>
+            <span class="skill-name">PyTorch</span>
+          </div>
+          <div class="skill-card">
+            <span class="skill-icon" style="--badge: #f7931e; color: #111">sk</span>
+            <span class="skill-name">scikit-learn</span>
+          </div>
+          <div class="skill-card">
+            <span class="skill-icon" style="--badge: #150458">Pd</span>
+            <span class="skill-name">Pandas</span>
+          </div>
+          <div class="skill-card">
+            <span class="skill-icon" style="--badge: #2496ed">Dk</span>
+            <span class="skill-name">Docker</span>
+          </div>
+          <div class="skill-card">
+            <span class="skill-icon" style="--badge: #f05032">Gt</span>
+            <span class="skill-name">Git</span>
+          </div>
+          <div class="skill-card">
+            <span class="skill-icon" style="--badge: #5a6270">Lx</span>
+            <span class="skill-name">Linux</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGETTI -->
+    <section id="projects" class="section container">
+      <div class="section-head">
+        <h2>Progetti</h2>
+        <p class="section-sub">Una selezione di lavori recenti e repository open source.</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="project-card">
+          <h3>Nome Progetto 1</h3>
+          <p>
+            Breve descrizione del problema che risolve, dell'architettura scelta
+            o del risultato ottenuto.
+          </p>
+          <ul class="tag-list">
+            <li>Python</li>
+            <li>FastAPI</li>
+            <li>PostgreSQL</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://github.com/tuo-username/progetto-1" target="_blank" rel="noopener noreferrer">Codice →</a>
+            <a href="https://progetto-1.example.com" target="_blank" rel="noopener noreferrer">Demo →</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h3>Nome Progetto 2</h3>
+          <p>
+            Applicazione web o CLI sviluppata per sperimentare con protocolli ad alte prestazioni.
+          </p>
+          <ul class="tag-list">
+            <li>TypeScript</li>
+            <li>gRPC</li>
+            <li>Docker</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://github.com/tuo-username/progetto-2" target="_blank" rel="noopener noreferrer">Codice →</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h3>Nome Progetto 3</h3>
+          <p>
+            Pipeline di analisi dati o esperimento di machine learning documentato passo per passo.
+          </p>
+          <ul class="tag-list">
+            <li>PyTorch</li>
+            <li>Pandas</li>
+            <li>SQLite</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://github.com/tuo-username/progetto-3" target="_blank" rel="noopener noreferrer">Codice →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- NOTE -->
+    <section id="notes" class="section container">
+      <div class="section-head">
+        <h2>Note e appunti</h2>
+        <p class="section-sub">Articoli brevi, guide e cosa sto imparando.</p>
+      </div>
+
+      <ul class="notes-list">
+        <li class="note-item">
+          <time datetime="2026-12-10">10 dic 2026</time>
+          <a href="note/grpc-intro.html">Come strutturare un servizio gRPC con Node.js</a>
+          <p>Note pratiche su file .proto, streaming e gestione degli errori.</p>
+        </li>
+        <li class="note-item">
+          <time datetime="2026-11-22">22 nov 2026</time>
+          <a href="note/indici-postgres.html">Indici in PostgreSQL: quando aiutano davvero</a>
+          <p>Esempi pratici con EXPLAIN ANALYZE su query lente.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- CONTATTI -->
+    <section id="contact" class="section container contact-box">
+      <h2>Contatti</h2>
+      <p>Vuoi collaborare a un progetto o fare due chiacchiere? Scrivimi qui:</p>
+      <div class="contact-links">
+        <a class="btn btn-primary" href="mailto:nome@esempio.it">Email</a>
+        <a class="btn btn-secondary" href="https://github.com/tuo-username" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn btn-secondary" href="https://linkedin.com/in/tuo-username" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© <span id="year">2026</span> [Il Tuo Nome] — Pubblicato su GitHub Pages.</p>
+  </footer>
+</body>
+</html>
