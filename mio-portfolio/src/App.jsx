@@ -8,36 +8,190 @@ const NAV_LINKS = [
 
 const PHRASES = ["Hello World!"];
 
+const DEVICON_BASE =
+  "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons";
+
+const ASSEMBLY_ICON = (
+  <svg
+    viewBox="0 0 24 24"
+    width="20"
+    height="20"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="2"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+  >
+    <rect x="6" y="6" width="12" height="12" rx="2" />
+    <rect x="9.5" y="9.5" width="5" height="5" />
+    <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" />
+  </svg>
+);
+
+const SQL_ICON = (
+  <svg
+    viewBox="0 0 24 24"
+    width="20"
+    height="20"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="2"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+  >
+    <ellipse cx="12" cy="5" rx="8" ry="3" />
+    <path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5" />
+    <path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3" />
+  </svg>
+);
+
 const SKILL_GROUPS = [
   {
     title: "Languages",
     items: [
-      { name: "Python", code: "Py", color: "#3776ab" },
-      { name: "JavaScript", code: "JS", color: "#e6c200", darkText: true },
-      { name: "C", code: "C", color: "#00599c" },
-      { name: "Assembly", code: "AS", color: "#654ff0" },
-      { name: "SQL", code: "SQL", color: "#00758f" },
+      {
+        name: "Python",
+        code: "Py",
+        color: "#3776ab",
+        icon: `${DEVICON_BASE}/python/python-original.svg`,
+      },
+        {
+        name: "Java",
+        code: "J",
+        color: "#3776ab",
+        icon: `${DEVICON_BASE}/java/java-original.svg`,
+      },
+        {
+        name: "Bash",
+        code: "Bh",
+        color: "#3776ab",
+        icon: `${DEVICON_BASE}/bash/bash-original.svg`,
+      },
+       {
+        name: "HTML5",
+        code: "HM5",
+        color: "#3776ab",
+        icon: `${DEVICON_BASE}/html5/html5-original.svg`,
+      },
+       {
+        name: "CSS3",
+        code: "CS3",
+        color: "#3776ab",
+        icon: `${DEVICON_BASE}/css3/css3-original.svg`,
+      },
+      {
+        name: "JavaScript",
+        code: "JS",
+        color: "#e6c200",
+        darkText: true,
+        icon: `${DEVICON_BASE}/javascript/javascript-original.svg`,
+      },
+      {
+        name: "C",
+        code: "C",
+        color: "#00599c",
+        icon: `${DEVICON_BASE}/c/c-original.svg`,
+      },
+      {
+        name: "Assembly",
+        code: "AS",
+        color: "#654ff0",
+        svg: ASSEMBLY_ICON,
+      },
+      {
+        name: "SQL",
+        code: "SQL",
+        color: "#00758f",
+        svg: SQL_ICON,
+      },
     ],
   },
   {
     title: "Backend e API",
-    items: [{ name: "FastAPI", code: "FA", color: "#009688" }],
+    items: [
+      {
+        name: "FastAPI",
+        code: "FA",
+        color: "#009688",
+        icon: `${DEVICON_BASE}/fastapi/fastapi-original.svg`,
+      },
+      {
+        name: "Flask",
+        code: "Fsk",
+        color: "#001",
+        icon: `${DEVICON_BASE}/flask/flask-original.svg`,
+      },
+      {
+        name: "Swagger",
+        code: "Sw",
+        color: "rgb(6, 241, 6)",
+        icon: `${DEVICON_BASE}/swagger/swagger-original.svg`,
+      },
+    ],
   },
   {
     title: "Database",
     items: [
-      { name: "PostgreSQL", code: "PG", color: "#336791" },
-      { name: "MySQL", code: "My", color: "#00758f" },
-      { name: "SQLite", code: "SL", color: "#0f80cc" },
-      { name: "MongoDB", code: "Mg", color: "#47a248" },
+      {
+        name: "PostgreSQL",
+        code: "PG",
+        color: "#336791",
+        icon: `${DEVICON_BASE}/postgresql/postgresql-original.svg`,
+      },
+      {
+        name: "MySQL",
+        code: "My",
+        color: "#00758f",
+        icon: `${DEVICON_BASE}/mysql/mysql-original.svg`,
+      },
+      {
+        name: "SQLite",
+        code: "SL",
+        color: "#0f80cc",
+        icon: `${DEVICON_BASE}/sqlite/sqlite-original.svg`,
+      },
+      {
+        name: "MongoDB",
+        code: "Mg",
+        color: "#47a248",
+        icon: `${DEVICON_BASE}/mongodb/mongodb-original.svg`,
+      },
     ],
   },
   {
     title: "AI, Data Science and Tools",
     items: [
-      { name: "Pandas", code: "Pd", color: "#150458" },
-      { name: "Docker", code: "Dk", color: "#2496ed" },
-      { name: "Git", code: "Gt", color: "#f05032" },
+      {
+        name: "Pandas",
+        code: "Pd",
+        color: "#150458",
+        icon: `${DEVICON_BASE}/pandas/pandas-original.svg`,
+      },
+      
+      {
+        name: "Docker",
+        code: "Dk",
+        color: "#2496ed",
+        icon: `${DEVICON_BASE}/docker/docker-original.svg`,
+      },
+      {
+        name: "Git",
+        code: "Gt",
+        color: "#f05032",
+        icon: `${DEVICON_BASE}/git/git-original.svg`,
+      },
+       {
+        name: "Gitlab",
+        code: "Gtlab",
+        color: "#f05032",
+        icon: `${DEVICON_BASE}/gitlab/gitlab-original.svg`,
+      },
+      {
+        name: "Github",
+        code: "Gth",
+        color: "#141414",
+        icon: `${DEVICON_BASE}/github/github-original.svg`,
+      },
     ],
   },
 ];
@@ -72,6 +226,54 @@ const PROJECTS = [
     ],
   },
 ];
+
+function SkillIcon({ skill }) {
+  const [failed, setFailed] = useState(false);
+
+  if (skill.svg) {
+    return (
+      <span
+        className="skill-icon"
+        style={{ "--badge": skill.color }}
+        aria-hidden="true"
+      >
+        {skill.svg}
+      </span>
+    );
+  }
+
+  if (skill.icon && !failed) {
+    return (
+      <span
+        className="skill-icon skill-icon--img"
+        style={{ "--badge": skill.iconBg || "#f4f6f8" }}
+        aria-hidden="true"
+      >
+        <img
+          src={skill.icon}
+          alt=""
+          width="22"
+          height="22"
+          loading="lazy"
+          onError={() => setFailed(true)}
+        />
+      </span>
+    );
+  }
+
+  return (
+    <span
+      className="skill-icon"
+      style={{
+        "--badge": skill.color,
+        color: skill.darkText ? "#111" : undefined,
+      }}
+      aria-hidden="true"
+    >
+      {skill.code}
+    </span>
+  );
+}
 
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -180,31 +382,42 @@ export default function App() {
 
       <main id="top">
         {/* HERO */}
+        {/* HERO */}
         <section className="hero">
-          <p className="eyebrow">Personal Portfolio</p>
-          <h1 className="hero-title">
-            <span id="typewriter">{typedText}</span>
-            <span className="cursor" aria-hidden="true">|</span>
-          </h1>
-          <p className="hero-lead">
-            Hi, I&apos;m Giovanni Sgarlata, a Master&apos;s student in Computer
-            Engineering holding a Bachelor&apos;s degree from Politecnico di
-            Torino. I enjoy turning ideas into real projects and picking up new
-            tools every day. Explore some of my work below, and feel free to get
-            in touch if you want to collaborate or simply chat.
-          </p>
-          <div className="hero-actions">
-            <a className="btn btn-primary" href="#projects">
-              See Projects
-            </a>
-            <a
-              className="btn btn-secondary"
-              href="https://github.com/tuo-username"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              See CV
-            </a>
+          <div className="hero-content">
+            <p className="eyebrow">Personal Portfolio</p>
+            <h1 className="hero-title">
+              <span id="typewriter">{typedText}</span>
+              <span className="cursor" aria-hidden="true">|</span>
+            </h1>
+            <p className="hero-lead">
+              Hi, I&apos;m Giovanni Sgarlata, a Master&apos;s student in Computer
+              Engineering holding a Bachelor&apos;s degree from Politecnico di
+              Torino. I enjoy turning ideas into real projects and picking up new
+              tools every day. Explore some of my work below, and feel free to get
+              in touch if you want to collaborate or simply chat.
+            </p>
+            <div className="hero-actions">
+              <a className="btn btn-primary" href="#projects">
+                See Projects
+              </a>
+              <a
+                className="btn btn-secondary"
+                href="https://github.com/tuo-username"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                See CV
+              </a>
+            </div>
+          </div>
+
+          <div className="hero-media">
+            <img
+              className="hero-photo"
+              src={`${import.meta.env.BASE_URL}foto_hero.jpg`}
+              alt="Giovanni Sgarlata"
+            />
           </div>
         </section>
 
@@ -221,15 +434,7 @@ export default function App() {
               <div className="skill-grid">
                 {group.items.map((skill) => (
                   <div className="skill-card" key={skill.name}>
-                    <span
-                      className="skill-icon"
-                      style={{
-                        "--badge": skill.color,
-                        color: skill.darkText ? "#111" : undefined,
-                      }}
-                    >
-                      {skill.code}
-                    </span>
+                    <SkillIcon skill={skill} />
                     <span className="skill-name">{skill.name}</span>
                   </div>
                 ))}
@@ -283,14 +488,7 @@ export default function App() {
             <a className="btn btn-primary" href="mailto:nome@esempio.it">
               Email
             </a>
-            <a
-              className="btn btn-secondary"
-              href="https://github.com/tuo-username"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              GitHub
-            </a>
+           
             <a
               className="btn btn-secondary"
               href="https://linkedin.com/in/tuo-username"
